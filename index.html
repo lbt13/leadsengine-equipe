@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#ECECEC" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0A0A0B" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="LE Équipe" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://yarnrmyhojxdfnrmmkiq.supabase.co" crossorigin />
+    <style>html{background:#ececec}html[data-theme=dark]{background:#0a0a0b}</style>
+    <title>LeadsEngine Équipe</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('le-team-theme') || 'auto';
+          if (t === 'auto') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', t);
+          document.documentElement.style.colorScheme = t;
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-CkL7PeiQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CeJL51hm.css">
+  </head>
+  <body>
+    <div id="root">
+      <!-- Écran affiché avant même le chargement du JS -->
+      <div style="min-height:100dvh;display:grid;place-items:center">
+        <svg viewBox="0 0 205 212" width="44" height="44" fill="none" aria-hidden="true"><path d="M0 0 L24 16 L24 187 L204 187 L188 211 L0 211 Z" fill="#8A8F98"/><g fill="#6361FC"><path d="M52 26 H201 L174 53 H52 Z"/><path d="M52 83 H190 L164 109 H52 Z"/><path d="M52 139 H198 L172 165 H52 Z"/></g></svg>
+      </div>
+    </div>
+  </body>
+</html>

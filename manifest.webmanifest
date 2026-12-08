@@ -1,0 +1,17 @@
+{
+  "name": "LeadsEngine Équipe",
+  "short_name": "LE Équipe",
+  "description": "Suivi d'équipe LeadsEngine : listes, fiches leads et appels.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ECECEC",
+  "theme_color": "#ECECEC",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
